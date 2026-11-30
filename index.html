@@ -726,7 +726,7 @@
         cta.onclick = () => {
           const destination = new URL('https://linkthem.net/?offer_id=5660&aff_id=17017');
           const source = new URLSearchParams(window.location.search).get('source');
-          if (source !== null) destination.searchParams.set('s1', source);
+          if (source !== null) destination.searchParams.set('source', source);
           window.location.href = destination.href;
         };
       }, 1350);
