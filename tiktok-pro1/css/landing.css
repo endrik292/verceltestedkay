@@ -1,0 +1,27 @@
+:root {
+  color-scheme: dark;
+  --background: 240 3% 7%;
+  --foreground: 0 0% 97%;
+  --card: 240 3% 16%;
+  --card-border: 240 3% 34%;
+  --primary: 177 92% 61%;
+  --muted: 240 3% 21%;
+  --muted-foreground: 240 3% 71%;
+  --ring: var(--primary);
+}
+html, body { background: hsl(var(--background)); }
+.brand-row {
+  display: flex;
+  align-items: center;
+  padding: 21px 0 16px;
+  border-bottom: 1px solid #ffffff1c;
+}
+.brand-row img { width: 140px; height: auto; }
+.text-gradient { background-image: linear-gradient(110deg, #6afff2, #25f4ee); }
+.offer-cta { background: #fe365f; color: #fff; box-shadow: 0 4px 20px #0005; }
+.offer-cta:hover { background: #dc254d; }
+.footer-note { max-width: 32ch; margin: 0 auto; padding-bottom: 1rem; color: #a4a4a8; font-size: .8125rem; line-height: 1.5; text-align: center; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #25f4ee; outline-offset: 3px; }
+@media (min-width: 550px) {
+  body { background: #09090a; }
+}
