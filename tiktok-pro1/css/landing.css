@@ -22,13 +22,3 @@ html, body { background: hsl(var(--background)); }
 .offer-cta:hover { background: #dc254d; }
 .footer-note { max-width: 32ch; margin: 0 auto; padding-bottom: 1rem; color: #a4a4a8; font-size: .8125rem; line-height: 1.5; text-align: center; }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid #25f4ee; outline-offset: 3px; }
-@media (min-width: 550px) {
-  body { background: #09090a; }
-  #root {
-    max-width: 64rem;
-    min-height: 100vh;
-    min-height: 100dvh;
-    margin-inline: auto;
-    background: hsl(var(--background));
-  }
-}
