@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  --background: 240 11% 96%;
+  --foreground: 240 4% 12%;
+  --card: 0 0% 100%;
+  --card-border: 240 5% 72%;
+  --primary: 211 100% 42%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 240 5% 87%;
+  --muted-foreground: 240 3% 39%;
+  --ring: var(--primary);
+  --font-landing-heading: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-landing-body: var(--font-landing-heading);
+}
+html, body { background: hsl(var(--background)); }
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 20px;
+}
+.tiktok-mark { height: 30px; width: auto; }
+.brand-divider { color: #77777e; font-size: 19px; font-weight: 400; }
+.pay-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: #101011;
+  font-size: 29px;
+  font-weight: 500;
+  letter-spacing: -.06em;
+  line-height: 1;
+}
+.pay-mark img { width: auto; height: 25px; }
+.text-gradient { background: none; color: hsl(var(--primary)); -webkit-text-fill-color: currentColor; }
+.step-number { background: #eaf3ff; color: hsl(var(--primary)); }
+.offer-cta { background: hsl(var(--primary)); color: white; border-radius: 999px; }
+.offer-cta:hover { background: #0059b6; }
+input[type="range"] { accent-color: hsl(var(--primary)); }
+input[type="range"]::-webkit-slider-thumb { background: white; border: 1px solid #c5c6ca; box-shadow: 0 1px 3px #0002; }
+.footer-note { max-width: 32ch; margin: 0 auto; padding-bottom: 1rem; color: #65656c; font-size: .8125rem; line-height: 1.5; text-align: center; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid hsl(var(--primary)); outline-offset: 3px; }
