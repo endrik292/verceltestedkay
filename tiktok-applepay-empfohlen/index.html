@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#080f21">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Empfohlen · Apple Pay Bonus</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background-color: #080f21; color: #fff; min-height: 100vh; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+.page-wrapper { width: 100%; margin: 0 auto; padding-bottom: 150px; position: relative; background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(91, 94, 215, 0.24) 0%, transparent 65%), #080f21; min-height: 100vh; }
+
+/* ── INFO BAR ── */
+.notif-bar { background: #111b30; border-bottom: 1px solid rgba(122, 128, 241, 0.18); color: #b6c0d5; font-size: 12.5px; font-weight: 500; text-align: center; padding: 0 16px; height: 42px; display: flex; align-items: center; justify-content: center; }
+.notif-bar strong { color: #fff; font-weight: 600; }
+.notif-bar .notif-amount { color: #a6a9ff; font-weight: 700; }
+
+/* ── CARDS ── */
+.card { background: linear-gradient(180deg, rgba(40,54,78,0.95) 0%, rgba(22,33,53,0.98) 100%); border: 1px solid rgba(122, 128, 241, 0.2); border-radius: 20px; box-shadow: 0 1px 0 rgba(122,128,241,0.06) inset, 0 12px 28px rgba(0,0,0,0.4); margin: 14px 16px; padding: 26px 22px; }
+
+/* ── HERO ── */
+.hero-card { text-align: center; padding-top: 32px; padding-bottom: 26px; position: relative; overflow: hidden; }
+.hero-glow { position: absolute; top: -80px; left: 50%; transform: translateX(-50%); width: 300px; height: 220px; background: radial-gradient(circle, rgba(122,128,241,0.28) 0%, transparent 70%); pointer-events: none; filter: blur(6px); }
+.logo-box {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 14px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  background: #111318;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 20px;
+}
+.logo-box img { display: block; width: 34px; height: 34px; object-fit: contain; filter: brightness(0) invert(1); }
+.apple-pay-mark { color: #fff; font-size: 19px; font-weight: 600; line-height: 1; letter-spacing: -.035em; }
+.hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(122,128,241,0.1); border: 1px solid rgba(122,128,241,0.4); border-radius: 999px; padding: 5px 14px; font-size: 12px; font-weight: 700; color: #c7c9ff; margin-bottom: 18px; position: relative; z-index: 1; letter-spacing: 0.06em; }
+.badge-dot { width: 6px; height: 6px; border-radius: 50%; background: #a6a9ff; box-shadow: 0 0 8px #a6a9ff; animation: blink 1.8s ease-in-out infinite; }
+@keyframes blink { 0%,100%{ opacity: 1; } 50%{ opacity: 0.35; } }
+.hero-amount { font-size: 76px; font-weight: 900; line-height: 1; letter-spacing: -0.04em; color: #fff; text-shadow: 0 0 50px rgba(122,128,241,0.5); margin-bottom: 6px; position: relative; z-index: 1; }
+.hero-label { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.6); margin-bottom: 6px; position: relative; z-index: 1; letter-spacing: 0.03em; }
+.hero-sub { font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.8); margin-bottom: 18px; position: relative; z-index: 1; }
+.live-status { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; color: #c7c9ff; background: rgba(122,128,241,0.08); border: 1px solid rgba(122,128,241,0.25); border-radius: 999px; padding: 6px 14px; position: relative; z-index: 1; }
+.live-dot { width: 7px; height: 7px; background: #a6a9ff; border-radius: 50%; flex-shrink: 0; }
+
+/* ── STATS ── */
+.stats-strip { display: flex; align-items: stretch; justify-content: space-between; margin: 0 16px 14px; padding: 16px 10px; background: rgba(255,255,255,0.03); border: 1px solid rgba(122,128,241,0.15); border-radius: 16px; }
+.stat-item { flex: 1; text-align: center; }
+.stat-num { font-size: 17px; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
+.stat-num.pink { color: #a6a9ff; }
+.stat-desc { font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 3px; }
+.stat-sep { width: 1px; background: rgba(255,255,255,0.08); margin: 2px 0; }
+
+/* ── STEPS CARD ── */
+.steps-label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 16px; }
+.steps-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.step-item { display: flex; align-items: center; gap: 13px; }
+.step-num { width: 28px; height: 28px; border-radius: 9px; background: rgba(122,128,241,0.15); border: 1px solid rgba(122,128,241,0.35); color: #a6a9ff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.step-num.done { background: #585ec7; border-color: #888df1; color: #fff; }
+.step-text { font-size: 14.5px; font-weight: 500; color: #c4cee0; }
+.step-text.strong { color: #fff; font-weight: 700; }
+
+/* ── RECO STEP ── */
+.step-item.reco-highlight { background: linear-gradient(135deg, rgba(122,128,241,0.15) 0%, rgba(255,255,255,0.06) 100%); border: 1px solid rgba(122,128,241,0.4); border-radius: 14px; padding: 12px 14px; cursor: pointer; transition: transform 0.15s ease, border-color 0.2s ease; width: 100%; font: inherit; color: inherit; text-align: left; }
+.step-item.reco-highlight:hover { border-color: rgba(122,128,241,0.7); transform: scale(1.01); }
+.reco-icon-box { width: 32px; height: 32px; border-radius: 50%; overflow: hidden; flex-shrink: 0; background: #151c31; display: flex; align-items: center; justify-content: center; }
+.reco-icon-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.reco-badge-pill { display: inline-flex; align-items: center; gap: 4px; background: rgba(122,128,241,0.18); border: 1px solid rgba(122,128,241,0.4); color: #bcbfff; font-size: 9.5px; font-weight: 800; text-transform: uppercase; padding: 2px 7px; border-radius: 99px; margin-top: 4px; }
+
+/* ── FOOTER ── */
+.legal { margin: 18px 22px 0; text-align: center; font-size: 11px; line-height: 1.55; color: rgba(255,255,255,0.38); }
+.legal a { color: rgba(255,255,255,0.55); text-decoration: underline; text-underline-offset: 2px; }
+
+/* ── STICKY CTA ── */
+.sticky-cta { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; background: rgba(8,15,33,0.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid rgba(122,128,241,0.2); padding: 12px 16px calc(24px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 -8px 32px rgba(0,0,0,0.6); z-index: 100; }
+.cta-eyebrow { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 11.5px; font-weight: 600; color: rgba(199,201,255,0.8); margin-bottom: 10px; letter-spacing: 0.01em; }
+.cta-eyebrow .dot { width: 5px; height: 5px; border-radius: 50%; background: #a6a9ff; flex-shrink: 0; }
+.cta-btn-main { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; background: linear-gradient(135deg,#a6a9ff 0%,#555bcf 100%); color: #fff; font-size: 16px; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; border: none; border-radius: 14px; padding: 17px 24px; cursor: pointer; font-family: inherit; text-decoration: none; box-shadow: 0 0 40px rgba(122,128,241,0.5), inset 0 1px 0 rgba(255,255,255,0.2); position: relative; overflow: hidden; animation: ctaBob 1.8s ease-in-out infinite; }
+@keyframes ctaBob { 0%,100%{ transform: translateY(0); box-shadow: 0 0 40px rgba(122,128,241,0.5); } 50%{ transform: translateY(-3px); box-shadow: 0 6px 50px rgba(122,128,241,0.65); } }
+.cta-btn-main::before { content: ''; position: absolute; top: 0; left: -80%; width: 55%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); transform: skewX(-15deg); animation: shimmer 2.5s ease-in-out infinite; }
+@keyframes shimmer { 0%{ left: -80%; } 55%{ left: 130%; } 100%{ left: 130%; } }
+.cta-btn-main:active { transform: scale(0.97) !important; animation: none; }
+.cta-arrow { font-size: 18px; line-height: 1; }
+.cta-note { text-align: center; font-size: 11.5px; color: rgba(255,255,255,0.4); margin-top: 8px; }
+.cta-note span { color: #a6a9ff; font-weight: 700; }
+
+/* ── MODAL (CENTERED) ── */
+.pre-go-overlay { display: none; position: fixed; inset: 0; z-index: 200; align-items: center; justify-content: center; background: rgba(0,0,0,0.85); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); padding: 18px; overflow-y: auto; }
+.pre-go-overlay.open { display: flex; }
+.pre-go-card { width: 100%; max-width: 380px; background: #1b2840; border: 1px solid rgba(122,128,241,0.45); border-radius: 24px; padding: 28px 22px 24px; text-align: center; animation: modalPop .25s cubic-bezier(0.16,1,0.3,1) both; position: relative; box-shadow: 0 12px 48px rgba(0,0,0,0.7), 0 0 40px rgba(122,128,241,0.25); margin: auto; }
+@keyframes modalPop { from { transform: scale(0.94); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.pre-go-close { position: absolute; top: 14px; right: 16px; width: 32px; height: 32px; border: none; background: rgba(255,255,255,0.08); border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #888; font-size: 20px; padding: 0; font-family: inherit; }
+.modal-icon-wrap { display: flex; justify-content: center; margin-bottom: 14px; }
+.modal-icon { width: 50px; height: 50px; padding: 6px; border-radius: 50%; background: #101629; border: 1.5px solid #747bd2; }
+.modal-icon img { border-radius: 50%; display: block; width: 100%; height: 100%; object-fit: contain; }
+.pre-go-kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #bcbfff; margin-bottom: 8px; }
+.pre-go-title { font-size: 22px; font-weight: 900; color: #fff; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 10px; }
+.pre-go-accent { color: #bcbfff; }
+.pre-go-desc { font-size: 13.5px; color: rgba(255,255,255,0.7); line-height: 1.5; margin-bottom: 18px; }
+.pre-go-desc strong { color: #fff; font-weight: 700; }
+.modal-callout { display: flex; align-items: center; gap: 12px; background: rgba(122,128,241,0.1); border: 1.5px solid rgba(122,128,241,0.35); border-radius: 12px; padding: 12px 14px; text-align: left; margin-bottom: 18px; }
+.callout-badge { background: #585ec7; color: #fff; font-size: 12px; font-weight: 900; border-radius: 8px; padding: 6px 9px; flex-shrink: 0; box-shadow: 0 0 12px rgba(122,128,241,0.3); }
+.callout-text b { display: block; font-size: 13.5px; font-weight: 800; color: #fff; margin-bottom: 2px; }
+.callout-text span { font-size: 11.5px; color: rgba(255,255,255,0.6); }
+.pre-go-btn { display: block; width: 100%; border: 0; border-radius: 999px; padding: 15px 20px; font-size: 15px; font-weight: 800; font-family: inherit; color: #fff; background: linear-gradient(135deg,#686ee0,#444aa9); cursor: pointer; box-shadow: 0 8px 24px rgba(99,105,218,0.4); text-decoration: none; margin-bottom: 10px; }
+.pre-go-btn:active { transform: scale(0.98); }
+.btn-sub-link { display: inline-block; font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,0.75); background: transparent; border: none; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; margin-top: 6px; padding: 6px 4px; font-family: inherit; }
+.btn-sub-link:hover { color: #fff; }
+
+.is-busy { opacity: 0.75; pointer-events: none; }
+/* Destination not configured yet: the control stays visible but inert. */
+.is-off { opacity: 0.45; cursor: not-allowed !important; pointer-events: none; box-shadow: none !important; }
+.cfg-msg { display: none; font-size: 11.5px; font-weight: 600; color: #ffb4c8; margin: 2px 0 8px; }
+.cfg-msg.show { display: block; }
+
+@media (min-width: 601px) {
+  .page-wrapper { padding-bottom: 170px; }
+  .card, .stats-strip, .legal { max-width: 520px; margin-inline: auto; }
+  .cta-btn-main { max-width: 520px; margin-inline: auto; }
+}
+@media(max-width:380px) { .hero-amount { font-size: 62px; } .stat-num { font-size: 15px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+<!-- INFO BAR -->
+<div class="notif-bar">
+<div><strong>Apple Pay Bonus</strong> · bis zu 100 € · ab 18+</div>
+</div>
+
+<!-- HERO -->
+<div class="card hero-card">
+<div class="hero-glow"></div>
+<div class="logo-box" role="img" aria-label="Apple Pay">
+  <img src="images/apple-logo.png" alt="" width="34" height="34">
+  <span class="apple-pay-mark" aria-hidden="true">Pay</span>
+</div>
+<div class="hero-badge"><span class="badge-dot"></span>Apple Pay Bonus</div>
+<div class="hero-label">APPLE PAY BONUS · BIS ZU</div>
+<div class="hero-amount">100&#8239;€</div>
+<div class="hero-sub">Dein Apple Pay Bonus über ein Partnerangebot</div>
+<div class="live-status">
+<span class="live-dot"></span>
+2 Spiele auf Empfohlen spielen, dann auszahlen
+</div>
+</div>
+
+<!-- STATS -->
+<div class="stats-strip">
+<div class="stat-item"><div class="stat-num">2</div><div class="stat-desc">Kurze Schritte</div></div>
+<div class="stat-sep"></div>
+<div class="stat-item"><div class="stat-num pink">0 €</div><div class="stat-desc">Anmeldung</div></div>
+<div class="stat-sep"></div>
+<div class="stat-item"><div class="stat-num">18+</div><div class="stat-desc">NUR DE</div></div>
+</div>
+
+<!-- STEPS -->
+<div class="card">
+<div class="steps-label">So funktioniert’s</div>
+<ol class="steps-list">
+<li class="step-item">
+<span class="step-num">1</span>
+<div class="step-text">Tippe unten auf „Jetzt starten“</div>
+</li>
+
+<!-- RECO STEP -->
+<li>
+<button type="button" class="step-item reco-highlight" id="openRecoModalBtn">
+<span class="reco-icon-box"><img src="images/empfohlen.png" alt=""></span>
+<span style="flex:1;">
+<span class="step-text strong" style="display:block;">2 Spiele auf Empfohlen spielen</span>
+<span class="reco-badge-pill">★ SCHNELL FREIGESCHALTET</span>
+</span>
+<span class="step-num done">2</span>
+</button>
+</li>
+
+<li class="step-item">
+<span class="step-num">3</span>
+<div class="step-text">Nach den 2 Spielen Auszahlung per Apple Pay wählen</div>
+</li>
+<li class="step-item">
+<span class="step-num">4</span>
+<div class="step-text">Bonus auszahlen lassen</div>
+</li>
+</ol>
+</div>
+
+<p class="legal">Diese Seite ist nicht mit Apple verbunden und wird nicht von Apple unterstützt. Es gelten die Teilnahme- und Auszahlungsbedingungen des Anbieters.<br><a href="/terms/">AGB</a> · <a href="/privacy/">Datenschutz</a></p>
+</div>
+
+<!-- STICKY CTA -->
+<div class="sticky-cta">
+<div class="cta-eyebrow"><span class="dot"></span>Dauert nur ein paar Minuten</div>
+<button type="button" class="cta-btn-main" id="openModalBtn">
+<span>JETZT STARTEN</span> <span class="cta-arrow">→</span>
+</button>
+<div class="cta-note"><span>Es gelten die Bedingungen des Anbieters.</span></div>
+</div>
+
+<!-- RECO MODAL -->
+<div id="recoModal" class="pre-go-overlay" role="dialog" aria-modal="true" aria-labelledby="recoTitle" aria-hidden="true">
+<div class="pre-go-card">
+<button type="button" class="pre-go-close" id="recoClose" aria-label="Schließen">×</button>
+<div class="modal-icon-wrap">
+<div class="modal-icon"><img src="images/empfohlen.png" alt=""></div>
+</div>
+<p class="pre-go-kicker">SCHRITT 1</p>
+<h2 class="pre-go-title" id="recoTitle"><span class="pre-go-accent">Empfohlen</span> laden &amp; spielen</h2>
+<p class="pre-go-desc">Hol dir die <strong>Empfohlen-App</strong> und <strong>spiel 2 Spiele</strong>. Danach verknüpfst du Apple Pay direkt in Empfohlen und zahlst dort aus. Empfohlen speichert deinen Fortschritt, du musst also nicht hierher zurück. Teilnahme- und Prämienbedingungen legt der Anbieter fest.</p>
+<div class="modal-callout">
+<div class="callout-badge">1</div>
+<div class="callout-text">
+<b>2 Spiele auf Empfohlen spielen</b>
+<span>Dann Apple Pay in Empfohlen verknüpfen und auszahlen</span>
+</div>
+</div>
+<a href="https://www.pcbdfv7trk.com/RCNHG2/2K4X81C/" class="pre-go-btn" id="recoGo" rel="noopener">Empfohlen spielen &amp; freischalten →</a>
+</div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  const offer = document.getElementById('recoGo');
+  const source = new URLSearchParams(window.location.search).get('source');
+  if (source) {
+    const destination = new URL(offer.href);
+    destination.searchParams.set('source_id', source);
+    offer.href = destination.href;
+  }
+
+  // ---- Popup ----
+  var modal = document.getElementById('recoModal');
+  var lastFocus = null;
+  function openModal(e){
+    if(e) e.preventDefault();
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    var c = document.getElementById('recoClose');
+    if(c) c.focus({ preventScroll: true });
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  document.getElementById('openModalBtn').addEventListener('click', openModal);
+  document.getElementById('openRecoModalBtn').addEventListener('click', openModal);
+  document.getElementById('recoClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  // Back from an offer (back-forward cache): close the popup, re-enable links.
+  window.addEventListener('pageshow', function(e){
+    if(!e.persisted) return;
+    closeModal();
+    Array.prototype.forEach.call(document.querySelectorAll('.is-busy'), function(a){ a.classList.remove('is-busy'); });
+  });
+})();
+</script>
+
+
+</body></html>
